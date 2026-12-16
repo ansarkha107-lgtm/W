@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">8BP Mirror</string>
+    <string name="mode_bank">Bank</string>
+    <string name="mode_kick">Kick</string>
+    <string name="pocket_label">Target Pocket</string>
+    <string name="rails_label">Mirror Rails</string>
+    <string name="clear_rails">Clear</string>
+    <string name="undo_rail">Undo</string>
+    <string name="preview_shot">Preview Shot</string>
+    <string name="stop_preview">Reset Balls</string>
+    <string name="toggle_mirror_ghost">Mirror Table</string>
+    <string name="toggle_rotate_table">Rotate Table</string>
+    <string name="presets_title">Shot Presets &amp; Drills</string>
+    <string name="fine_tune_title">Precision Nudge</string>
+    <string name="cue_ball_label">Cue Ball</string>
+    <string name="object_ball_label">Object Ball</string>
+    <string name="cut_angle_label">Cut Angle</string>
+    <string name="ghost_ball_label">Ghost Ball</string>
+    <string name="rnax_menu_title">RNAX107</string>
+    <string name="freeze_label">Freeze</string>
+    <string name="unfreeze_label">Unfreeze</string>
+    <string name="hide_hud_label">Hide</string>
+    <string name="show_hud_label">Show</string>
+    <string name="rack_16_balls">16-Ball Rack</string>
+    <string name="auto_ball_detect">Auto Ball Detect</string>
+    <string name="auto_cushion_shot">Auto Cushion</string>
+    <string name="auto_aim_lock">Auto Aim Lock</string>
+    <string name="aim_wheel_label">Aim Wheel</string>
+    <string name="cue_force_label">Cue Force</string>
+    <string name="line_always_label">Lines Always On</string>
+</resources>

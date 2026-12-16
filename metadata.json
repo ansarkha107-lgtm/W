@@ -1,0 +1,6 @@
+{
+  "name": "8BP Mirror",
+  "description": "Interactive 8-Ball Pool mirror shot geometry solver for bank and kick shots with diamond sights, ghost-ball aiming, and virtual reflection paths.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
